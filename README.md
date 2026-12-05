@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou José Ailton 👋
 
-<!--
-**fariasr90/fariasr90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS), 
+começando minha jornada como desenvolvedor Front-end.
 
-Here are some ideas to get you started:
+## 🌱 Estudando agora
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+
+## 🎯 Objetivo
+Criar projetos práticos e conquistar minha primeira vaga na área.
+
+## 📫 Contato
+- LinkedIn: www.linkedin.com/in/farias-rodrigues
+- E-mail: fariasr90@gmail.com
